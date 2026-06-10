@@ -1,0 +1,938 @@
+[
+  {
+    "status": "error",
+    "url": "https://jobs.ashbyhq.com/starbridge/117e56db-e1b7-4f83-bc18-44af88efa04e",
+    "detail": "AgentHistoryList(all_results=[ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory='Navigated to https://jobs.ashbyhq.com/starbridge/117e56db-e1b7-4f83-bc18-44af88efa04e', extracted_content='\ud83d\udd17 Navigated to https://jobs.ashbyhq.com/starbridge/117e56db-e1b7-4f83-bc18-44af88efa04e', include_extracted_content_only_once=False, metadata=None, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked a role=tab \"Application\" id=job-application-form', include_extracted_content_only_once=False, metadata={'click_x': 888.0, 'click_y': 197.0078125}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=\"Typed 'Piyussh Singhal'\", extracted_content=\"Typed 'Piyussh Singhal'\", include_extracted_content_only_once=False, metadata={'input_x': 906.0, 'input_y': 406.80859375}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=\"Typed 'p@piyussh.com'\", extracted_content=\"Typed 'p@piyussh.com'\", include_extracted_content_only_once=False, metadata={'input_x': 906.0, 'input_y': 514.80859375}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=\"Typed '+19094747054'\", extracted_content=\"Typed '+19094747054'\", include_extracted_content_only_once=False, metadata={'input_x': 906.0, 'input_y': 622.80859375}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=\"Typed 'https://linkedin.com/in/PiyusshS'\", extracted_content=\"Typed 'https://linkedin.com/in/PiyusshS'\", include_extracted_content_only_once=False, metadata={'input_x': 906.0, 'input_y': 454.91015625}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=\"Typed 'San Francisco, CA'\\n\ud83d\udca1 This is an autocomplete field. Wait for suggestions to appear, then click the correct suggestion instead of pressing Enter.\", extracted_content=\"Typed 'San Francisco, CA'\\n\ud83d\udca1 This is an autocomplete field. Wait for suggestions to appear, then click the correct suggestion instead of pressing Enter.\", include_extracted_content_only_once=False, metadata={'input_x': 906.0, 'input_y': 173.30859375}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked div role=option \"San Francisco, California, Uni...\" id=:r3:', include_extracted_content_only_once=False, metadata={'click_x': 906.0, 'click_y': 219.0}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory='Uploaded file /Users/techsavvy/Documents/Resume/April2026/Singhal_Resume.pdf to element 406', extracted_content='Successfully uploaded file to index 406', include_extracted_content_only_once=False, metadata=None, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error='1 validation error for AgentOutput\\n  Invalid JSON: trailing characters at line 2 column 1 [type=json_invalid, input_value=\\'{\"thinking\":\"We\u2019re on ..._to_display\":null}}]\\\\n}\\', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid', attachments=None, images=None, long_term_memory=None, extracted_content=None, include_extracted_content_only_once=False, metadata=None, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=\"Typed 'I\u2019ve built and shipped agentic systems that operate reliably in production settings, including distributed workflows that handle real-world scale and failure modes. Most recently, I created Colyap.com\u2014an AI companion over normal voice calls that remembers important context and can follow up by text\u2014grounding long-term memory and context engineering in a product I use daily. I\u2019m excited about Starbridge because your work sits at the intersection of applied AI and practical engineering, and I\u2019d bring strong full-stack and systems experience, along with client-facing communication, to build useful AI products end-to-end.'\", extracted_content=\"Typed 'I\u2019ve built and shipped agentic systems that operate reliably in production settings, including distributed workflows that handle real-world scale and failure modes. Most recently, I created Colyap.com\u2014an AI companion over normal voice calls that remembers important context and can follow up by text\u2014grounding long-term memory and context engineering in a product I use daily. I\u2019m excited about Starbridge because your work sits at the intersection of applied AI and practical engineering, and I\u2019d bring strong full-stack and systems experience, along with client-facing communication, to build useful AI products end-to-end.'\", include_extracted_content_only_once=False, metadata={'input_x': 906.0, 'input_y': 745.015625}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory='Scrolled down 0.6 pages', extracted_content='\ud83d\udd0d Scrolled down 0.6 pages', include_extracted_content_only_once=False, metadata=None, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=\"Typed 'I\u2019ve built and shipped agentic systems that operate reliably in production settings, including distributed workflows that handle real-world scale and failure modes. Most recently, I created Colyap.com\u2014an AI companion over normal voice calls that remembers important context and can follow up by text\u2014grounding long-term memory and context engineering in a product I use daily. I\u2019m excited about Starbridge because your work sits at the intersection of applied AI and practical engineering, and I\u2019d bring strong full-stack and systems experience, along with client-facing communication, to build useful AI products end-to-end.'\", extracted_content=\"Typed 'I\u2019ve built and shipped agentic systems that operate reliably in production settings, including distributed workflows that handle real-world scale and failure modes. Most recently, I created Colyap.com\u2014an AI companion over normal voice calls that remembers important context and can follow up by text\u2014grounding long-term memory and context engineering in a product I use daily. I\u2019m excited about Starbridge because your work sits at the intersection of applied AI and practical engineering, and I\u2019d bring strong full-stack and systems experience, along with client-facing communication, to build useful AI products end-to-end.'\", include_extracted_content_only_once=False, metadata={'input_x': 906.0, 'input_y': 259.015625}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"No\"', include_extracted_content_only_once=False, metadata={'click_x': 690.0, 'click_y': 406.3671875}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"Yes\"', include_extracted_content_only_once=False, metadata={'click_x': 612.0, 'click_y': 515.46875}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"No\"', include_extracted_content_only_once=False, metadata={'click_x': 690.0, 'click_y': 624.5703125}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory='Scrolled down 0.8 pages', extracted_content='\ud83d\udd0d Scrolled down 0.8 pages', include_extracted_content_only_once=False, metadata=None, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error='1 validation error for AgentOutput\\n  Invalid JSON: trailing characters at line 9 column 1 [type=json_invalid, input_value=\\'{\\\\n  \"thinking\":\"We must...ait\":{\"seconds\":5}}]\\\\n}\\', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid', attachments=None, images=None, long_term_memory=None, extracted_content=None, include_extracted_content_only_once=False, metadata=None, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"No\"', include_extracted_content_only_once=False, metadata={'click_x': 690.0, 'click_y': 179.8671875}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"Yes\"', include_extracted_content_only_once=False, metadata={'click_x': 612.0, 'click_y': 288.96875}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"No\"', include_extracted_content_only_once=False, metadata={'click_x': 690.0, 'click_y': 398.0703125}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"Submit Application\"', include_extracted_content_only_once=False, metadata={'click_x': 906.0, 'click_y': 656.87890625}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"Yes\"', include_extracted_content_only_once=False, metadata={'click_x': 612.0, 'click_y': 454.875}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"Yes\"', include_extracted_content_only_once=False, metadata={'click_x': 612.0, 'click_y': 278.96875}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"No\"', include_extracted_content_only_once=False, metadata={'click_x': 690.0, 'click_y': 398.0703125}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"Submit Application\"', include_extracted_content_only_once=False, metadata={'click_x': 906.0, 'click_y': 656.87890625}, include_in_memory=False), ActionResult(is_done=False, success=None, judgement=None, error=None, attachments=None, images=None, long_term_memory=None, extracted_content='Clicked button \"Upload file\"', include_extracted_content_only_once=False, metadata=None, include_in_memory=False), ActionResult(is_done=True, success=False, judgement=JudgementResult(reasoning='The agent successfully navigated to the Ashby application, read enough of the form to identify the role details, filled the core personal fields, uploaded the resume file, answered the free-text question with a tailored 2\u20134 sentence response, and selected the required yes/no fields. However, the application was not actually submitted because Ashby returned a spam-flag error on submission, so the user\u2019s request to complete and report a successful application was not satisfied. There was no CAPTCHA encountered; the blocker was the platform\u2019s anti-spam check. Tool usage was mostly effective, though there were some unnecessary repeated clicks on the yes/no buttons and autocomplete handling, and the agent did not recover past the submission failure. Overall, the final outcome is unsuccessful because the key end state\u2014successful submission\u2014did not occur.', verdict=False, failure_reason='The application submission was blocked by Ashby\u2019s spam detection message, so the form was not successfully submitted. The agent therefore did not complete the user\u2019s request. No CAPTCHA was encountered; this was a submission failure, not a completed application.', impossible_task=False, reached_captcha=False), error=None, attachments=[], images=None, long_term_memory=\"Task completed: False - ERROR: We couldn't submit your application \u2014 \u201cYour application submission was flagged as possible sp - 77 more characters\", extracted_content=\"ERROR: We couldn't submit your application \u2014 \u201cYour application submission was flagged as possible spam. If you believe this was a mistake, please submit your application again.\u201d\", include_extracted_content_only_once=False, metadata=None, include_in_memory=False)], all_model_outputs=[{'navigate': {'url': 'https://jobs.ashbyhq.com/starbridge/117e56db-e1b7-4f83-bc18-44af88efa04e', 'new_tab': False}, 'interacted_element': None}, {'click': {'index': 15}, 'interacted_element': DOMInteractedElement(node_id=447, backend_node_id=15, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='A', attributes={'class': '_tab_5yu8i_29', 'id': 'job-application-form', 'aria-controls': 'form', 'tabindex': '-1', 'aria-selected': 'false', 'role': 'tab', 'href': '/starbridge/117e56db-e1b7-4f83-bc18-44af88efa04e/application'}, bounds=DOMRect(x=788.0, y=178.0078125, width=200.0, height=38.0), x_path='html/body/div/div[2]/div[2]/div[2]/nav/a[2]', element_hash=935238668926609719, stable_hash=14770296724208773425, ax_name='Application')}, {'input': {'index': 411, 'text': 'Piyussh Singhal', 'clear': True}, 'interacted_element': DOMInteractedElement(node_id=853, backend_node_id=411, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='INPUT', attributes={'placeholder': 'Type here...', 'name': '_systemfield_name', 'required': '', 'id': '_systemfield_name', 'type': 'text', 'class': '_input_80epu_28 _input_1e3gg_32', 'value': ''}, bounds=DOMRect(x=572.0, y=379.609375, width=668.0, height=54.3984375), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[1]/div/input', element_hash=530807379556628032, stable_hash=1040806933901591127, ax_name='Name*')}, {'input': {'index': 416, 'text': 'p@piyussh.com', 'clear': True}, 'interacted_element': DOMInteractedElement(node_id=864, backend_node_id=416, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='INPUT', attributes={'placeholder': 'hello@example.com...', 'name': '_systemfield_email', 'required': '', 'id': '_systemfield_email', 'type': 'email', 'class': '_input_80epu_28 _input_1e3gg_32', 'value': ''}, bounds=DOMRect(x=572.0, y=487.609375, width=668.0, height=54.3984375), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[2]/div/input', element_hash=1422819543062818778, stable_hash=47981971222466105, ax_name='Email*')}, {'input': {'index': 422, 'text': '+19094747054', 'clear': True}, 'interacted_element': DOMInteractedElement(node_id=874, backend_node_id=422, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='INPUT', attributes={'placeholder': '1-415-555-1234...', 'name': '14ea9c3f-a66c-4401-a0ee-5f9c8d1bc0ab', 'required': '', 'id': '14ea9c3f-a66c-4401-a0ee-5f9c8d1bc0ab', 'type': 'tel', 'class': '_input_80epu_28 _input_1e3gg_32', 'value': ''}, bounds=DOMRect(x=572.0, y=595.609375, width=668.0, height=54.3984375), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[3]/input', element_hash=8524745266679913093, stable_hash=18170885802921885029, ax_name='Phone Number*')}, {'input': {'index': 444, 'text': 'https://linkedin.com/in/PiyusshS', 'clear': True}, 'interacted_element': DOMInteractedElement(node_id=922, backend_node_id=444, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='INPUT', attributes={'placeholder': 'https://example.com...', 'name': 'af8c6b0d-3f3d-4e6a-b2cd-bd1ad41e61a4', 'required': '', 'id': 'af8c6b0d-3f3d-4e6a-b2cd-bd1ad41e61a4', 'type': 'url', 'class': '_input_80epu_28 _input_1e3gg_32', 'value': ''}, bounds=DOMRect(x=572.0, y=985.2109375, width=668.0, height=54.3984375), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[6]/div/input', element_hash=1693289506059078959, stable_hash=17631131869159264228, ax_name='LinkedIn*')}, {'input': {'index': 425, 'text': 'San Francisco, CA', 'clear': True}, 'interacted_element': DOMInteractedElement(node_id=885, backend_node_id=425, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='INPUT', attributes={'class': '_input_d7ago_28', 'placeholder': 'Start typing...', 'aria-autocomplete': 'list', 'aria-expanded': 'false', 'aria-haspopup': 'listbox', 'role': 'combobox', 'value': ''}, bounds=DOMRect(x=572.0, y=703.609375, width=668.0, height=54.3984375), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[4]/div/input', element_hash=1574582014367379955, stable_hash=1574582014367379955, ax_name='Start typing...')}, {'click': {'index': 662}, 'interacted_element': DOMInteractedElement(node_id=1356, backend_node_id=662, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='DIV', attributes={'role': 'option', 'id': ':r3:', 'aria-selected': 'true', 'class': '_result_d7ago_107 _active_d7ago_88'}, bounds=DOMRect(x=574.0, y=197.0, width=664.0, height=45.0), x_path='html/body/div[2]/div/div/div[1]', element_hash=3512650372321757810, stable_hash=170241893207297246, ax_name='San Francisco, California, United States')}, {'upload_file': {'index': 406, 'path': '/Users/techsavvy/Documents/Resume/April2026/Singhal_Resume.pdf'}, 'interacted_element': DOMInteractedElement(node_id=1148, backend_node_id=406, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='INPUT', attributes={'accept': 'application/pdf,.pdf,application/msword,.doc,application/vnd.openxmlformats-officedocument.wordprocessingml.document,.docx,application/vnd.oasis.opendocument.text,.odt,application/rtf,.rtf', 'type': 'file', 'tabindex': '-1', 'style': 'border: 0px; clip: rect(0px, 0px, 0px, 0px); clip-path: inset(50%); height: 1px; margin: 0px -1px -1px 0px; overflow: hidden; padding: 0px; position: absolute; width: 1px; white-space: nowrap;'}, bounds=DOMRect(x=589.0, y=-299.9921875, width=1.0, height=1.0), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[1]/div/input', element_hash=6513248044951758477, stable_hash=6513248044951758477, ax_name=None)}, {'input': {'index': 734, 'text': 'I\u2019ve built and shipped agentic systems that operate reliably in production settings, including distributed workflows that handle real-world scale and failure modes. Most recently, I created Colyap.com\u2014an AI companion over normal voice calls that remembers important context and can follow up by text\u2014grounding long-term memory and context engineering in a product I use daily. I\u2019m excited about Starbridge because your work sits at the intersection of applied AI and practical engineering, and I\u2019d bring strong full-stack and systems experience, along with client-facing communication, to build useful AI products end-to-end.', 'clear': True}, 'interacted_element': DOMInteractedElement(node_id=1978, backend_node_id=734, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='TEXTAREA', attributes={'placeholder': 'Type here...', 'required': '', 'name': 'f66b6b01-c856-4dbf-9b8c-ee58d0444a1e', 'id': 'f66b6b01-c856-4dbf-9b8c-ee58d0444a1e', 'class': '_input_zf0lr_28 _input_1e3gg_32 ', 'rows': '4'}, bounds=DOMRect(x=572.0, y=698.015625, width=668.0, height=132.0), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[7]/textarea', element_hash=1540112095890345833, stable_hash=4282562668801550161, ax_name='What exceptional work have you done?*')}, {'scroll': {'down': True, 'pages': 0.6}, 'interacted_element': None}, {'input': {'index': 734, 'text': 'I\u2019ve built and shipped agentic systems that operate reliably in production settings, including distributed workflows that handle real-world scale and failure modes. Most recently, I created Colyap.com\u2014an AI companion over normal voice calls that remembers important context and can follow up by text\u2014grounding long-term memory and context engineering in a product I use daily. I\u2019m excited about Starbridge because your work sits at the intersection of applied AI and practical engineering, and I\u2019d bring strong full-stack and systems experience, along with client-facing communication, to build useful AI products end-to-end.', 'clear': True}, 'interacted_element': DOMInteractedElement(node_id=2323, backend_node_id=734, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='TEXTAREA', attributes={'placeholder': 'Type here...', 'required': '', 'name': 'f66b6b01-c856-4dbf-9b8c-ee58d0444a1e', 'id': 'f66b6b01-c856-4dbf-9b8c-ee58d0444a1e', 'class': '_input_zf0lr_28 _input_1e3gg_32 ', 'rows': '4'}, bounds=DOMRect(x=572.0, y=193.015625, width=668.0, height=132.0), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[7]/textarea', element_hash=1540112095890345833, stable_hash=4282562668801550161, ax_name='What exceptional work have you done?*')}, {'click': {'index': 736}, 'interacted_element': DOMInteractedElement(node_id=2338, backend_node_id=736, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_container_pjyt6_1 _option_1svni_32 '}, bounds=DOMRect(x=650.0, y=378.6171875, width=80.0, height=55.5), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[8]/div/button[2]', element_hash=1437721892662491287, stable_hash=2217188447669153026, ax_name='No')}, {'click': {'index': 740}, 'interacted_element': DOMInteractedElement(node_id=2347, backend_node_id=740, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_container_pjyt6_1 _option_1svni_32 '}, bounds=DOMRect(x=572.0, y=487.71875, width=80.0, height=55.5), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[9]/div/button[1]', element_hash=5407061816137823236, stable_hash=13424908701158885052, ax_name='Yes')}, {'click': {'index': 746}, 'interacted_element': DOMInteractedElement(node_id=2360, backend_node_id=746, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_container_pjyt6_1 _option_1svni_32 '}, bounds=DOMRect(x=650.0, y=596.8203125, width=80.0, height=55.5), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[10]/div/button[2]', element_hash=1437721892662491287, stable_hash=2217188447669153026, ax_name='No')}, {'scroll': {'down': True, 'pages': 0.8}, 'interacted_element': None}, {'click': {'index': 736}, 'interacted_element': DOMInteractedElement(node_id=3036, backend_node_id=736, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_container_pjyt6_1 _option_1svni_32 _active_1svni_57'}, bounds=DOMRect(x=650.0, y=152.6171875, width=80.0, height=55.5), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[8]/div/button[2]', element_hash=4896884689799377325, stable_hash=2217188447669153026, ax_name='No')}, {'click': {'index': 740}, 'interacted_element': DOMInteractedElement(node_id=3045, backend_node_id=740, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_container_pjyt6_1 _option_1svni_32 _active_1svni_57'}, bounds=DOMRect(x=572.0, y=261.71875, width=80.0, height=55.5), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[9]/div/button[1]', element_hash=1298203332318261625, stable_hash=13424908701158885052, ax_name='Yes')}, {'click': {'index': 746}, 'interacted_element': DOMInteractedElement(node_id=3058, backend_node_id=746, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_container_pjyt6_1 _option_1svni_32 _active_1svni_57'}, bounds=DOMRect(x=650.0, y=370.8203125, width=80.0, height=55.5), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[10]/div/button[2]', element_hash=4896884689799377325, stable_hash=2217188447669153026, ax_name='No')}, {'click': {'index': 489}, 'interacted_element': DOMInteractedElement(node_id=3075, backend_node_id=489, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_button_zyh3g_28 _primary_zyh3g_97  _greedy_zyh3g_221  _submitButton_5yu8i_411 ashby-application-form-submit-button'}, bounds=DOMRect(x=556.0, y=631.3203125, width=700.0, height=52.1171875), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/button', element_hash=1441302673744798265, stable_hash=102047121459777342, ax_name='Submit Application')}, {'click': {'index': 735}, 'interacted_element': DOMInteractedElement(node_id=3401, backend_node_id=735, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_container_pjyt6_1 _option_1svni_32 '}, bounds=DOMRect(x=572.0, y=152.6171875, width=80.0, height=55.5), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[8]/div/button[1]', element_hash=5407061816137823236, stable_hash=13424908701158885052, ax_name='Yes')}, {'click': {'index': 740}, 'interacted_element': DOMInteractedElement(node_id=3412, backend_node_id=740, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_container_pjyt6_1 _option_1svni_32 '}, bounds=DOMRect(x=572.0, y=261.71875, width=80.0, height=55.5), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[9]/div/button[1]', element_hash=5407061816137823236, stable_hash=13424908701158885052, ax_name='Yes')}, {'click': {'index': 746}, 'interacted_element': DOMInteractedElement(node_id=3425, backend_node_id=746, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_container_pjyt6_1 _option_1svni_32 '}, bounds=DOMRect(x=650.0, y=370.8203125, width=80.0, height=55.5), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[2]/div/div[10]/div/button[2]', element_hash=1437721892662491287, stable_hash=2217188447669153026, ax_name='No')}, {'click': {'index': 489}, 'interacted_element': DOMInteractedElement(node_id=3816, backend_node_id=489, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_button_zyh3g_28 _primary_zyh3g_97  _greedy_zyh3g_221  _submitButton_5yu8i_411 ashby-application-form-submit-button'}, bounds=DOMRect(x=556.0, y=631.3203125, width=700.0, height=52.1171875), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/button', element_hash=1441302673744798265, stable_hash=102047121459777342, ax_name='Submit Application')}, {'click': {'index': 396}, 'interacted_element': DOMInteractedElement(node_id=4014, backend_node_id=396, frame_id=None, node_type=<NodeType.ELEMENT_NODE: 1>, node_value='', node_name='BUTTON', attributes={'class': '_button_zyh3g_28 _secondary_zyh3g_115    _ctaButton_xd2v0_94'}, bounds=DOMRect(x=1097.8828125, y=-1023.4921875, width=109.78125, height=37.0), x_path='html/body/div[1]/div[2]/div[2]/div[2]/div/div[1]/div/div[1]/div[1]/div[2]/button', element_hash=1233417862104005047, stable_hash=2744657149775245910, ax_name='Upload file')}, {'done': {'text': \"ERROR: We couldn't submit your application \u2014 \u201cYour application submission was flagged as possible spam. If you believe this was a mistake, please submit your application again.\u201d\", 'success': False}, 'interacted_element': None}])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "starbridge"
+  },
+  {
+    "status": "timeout",
+    "url": "https://jobs.ashbyhq.com/oneapp/b0d1f783-72a8-43e9-a383-03ab3f8e5d61",
+    "detail": "Timed out after 180 seconds",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "oneapp"
+  },
+  {
+    "status": "timeout",
+    "url": "https://jobs.ashbyhq.com/Nango/8f6da27a-07e1-4071-8310-0a4f432e34ea",
+    "detail": "Timed out after 180 seconds",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "Nango"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/reedsy/b043b550-02b7-416f-8969-5db8fd9dc8ee",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "reedsy"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/moment/9e9306c1-987b-4609-ad5e-8eaa92f16d44",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "moment"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/solanalabs/bf8c6a28-c0c4-4877-9368-66cb34ceff3a",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "solanalabs"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/hockeystack/449b62dd-434d-4f42-b005-cf2bc74dba4d",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "hockeystack"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/hercules/74b8c4b2-dbdb-48a0-9b8c-45f2c20add7e?utm_source=portfoliojobs.a16z.com",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "hercules"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/layerfi/c8e4e1fb-eda0-4340-8d1e-f8b81a72f110",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "layerfi"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/speak/5deeef02-1cd1-4a3c-903f-8542d6afce70",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "speak"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/newform/2a5b761b-4f0d-4acd-8f11-644232a515d1",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "newform"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/junior/52a74883-a538-4621-b573-a8cf6467781f",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "junior"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/solveintelligence/972bab7a-a285-4d22-af00-9ff9d3e41776",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "solveintelligence"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/august-health/f575edd6-5a99-49dd-9504-fb25b810919e?utm_source=General%2520Catalyst%2520job%2520board&embed=js",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "august-health"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/depthfirst/a2416174-4eee-416f-bf5e-e3b7d9c0b4d5",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "depthfirst"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/deduction/fecc9f25-621b-4ef8-966a-bd97dd5730be",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "deduction"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Grindr%20LLC/3857c188-f747-4f3d-99fe-3882cd272e6b",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "Grindr%20LLC"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/polymarket/27509c31-5cfe-4191-87eb-e993cb500b8a",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "polymarket"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Relace/2deb110b-b848-4316-a120-f1864d788e94",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "Relace"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/contextual/446352ab-3bf4-40d7-b23a-b98ebaaf4842",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "contextual"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/paraform/eb8347b6-f540-4456-898d-8ff96a6eb6d5",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "paraform"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/webai/3bb2235c-c9ec-4f3f-831f-e6c40a13e90f",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "webai"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/lazer/e20de413-49f1-4fef-a966-62fad8168e30",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "lazer"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/prelude/c196eb55-a63b-43d4-beb2-ee9a5524f13d",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "prelude"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Hippocratic%20AI/efa7cccb-e8f3-49a1-ab2e-2e5dc56107b7",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "Hippocratic%20AI"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/miramace/a7bf4256-873f-494a-a84d-5861dbd3a576",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "miramace"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/adaptive-ml/c247ed75-6eb0-4b50-a3ac-78fc239f4d95",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "adaptive-ml"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/ravenna/fdefabaf-0665-407d-a7ac-22b7ee67afaa",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "ravenna"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/omnea/040bf767-903a-43a6-9850-58d55c928b55",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "omnea"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/hedra/da0ed497-8952-4dea-8057-91c32de437f5",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "hedra"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/SkyLink/e1b4fc38-d6b5-4595-b9e6-5b955021625b",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "SkyLink"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/elevenlabs/6a530871-b6c6-4783-ac6b-69cc3b084192",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "elevenlabs"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "sarvam"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/seamflow/072e72dc-09ac-4823-a20c-717f0651fab7",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "seamflow"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Chromatic/dff6690a-78f7-425a-a22a-6094864f7f17",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "Chromatic"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/threataware/c06de98d-81c2-4948-a6cb-df070f8c2df2",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "threataware"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/factory/2243dab2-62dc-4c64-b4bc-8f7314475607",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "factory"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/infisical/782b9da8-20e1-48b2-919e-6c5430c58628",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "infisical"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/synthesia/36ffd056-0141-487e-8f6c-83b52c074f62",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "synthesia"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Pulsora%20Inc/030c8e56-a7df-4986-b8af-104a1c9ec701",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "Pulsora%20Inc"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/benchling/323e4f43-cd7d-4b6c-acad-981893636bfb",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "benchling"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/conversion/c38175bc-c8d4-412b-8da0-b18e939457ce",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "conversion"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/quora/a122f2da-4184-484b-b0b8-682f52ce5c8f",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "quora"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/titan/7df6ad1b-3002-466d-931e-c5f471aa7265",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "titan"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/assured/e1a2fd46-3ce8-49e6-a4ab-426637a3567f",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "assured"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/rerun/5bd63d59-2c26-4066-bbd1-808d850a9a20",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "rerun"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Lightfield/412ff3ec-19d5-41d9-847c-0a93a80ed191",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "Lightfield"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/triggerdev/6f0f1783-fb08-4ec6-97d1-3f2c26005faf",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "triggerdev"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/rillet/fa5a733f-84aa-41af-8b4d-0b5be16d1e64",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "rillet"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/macroscope/984d0037-90d9-44ea-8bb9-371f0e5dc615",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "macroscope"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/phonely/c51f43fe-a913-4d1d-adc2-1d683cc813b6",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "phonely"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/rebel-space-technologies/a85f59ea-6723-49c9-87a1-7587ef93ff6a",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "rebel-space-technologies"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/revv-hq/cd561261-29a4-426c-b9c8-d9ab8b767937",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "revv-hq"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/datasnipper.com/6c509d96-c35c-4a02-b447-2f08ee6885d2",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "datasnipper.com"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/infinity-constellation/30fac65e-bcd7-4ecc-9477-fc7c8c8a9f52",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "infinity-constellation"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Playground/4a93c13a-a270-4772-9399-9ba5804f97a6",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "Playground"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/datacurve/a9c95033-12f6-4c5f-8d64-9c29aa80fc25",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "datacurve"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/eigen-labs/c02fa001-23c9-4d68-8c0a-e27a742d76a4",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "eigen-labs"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/junior/f743f052-2885-43b1-b517-4cc58f5e65f1",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "junior"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Plaud/34572169-f146-49e9-938b-5c48317f0a7d",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "Plaud"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/causaly/80555fe6-2996-468a-b73b-b65a48f98bdf",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "causaly"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Varick-Agents/d015b0db-a652-47c2-adde-3e766adbd133",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "Varick-Agents"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/loot-labs/727be8c3-316f-41e4-9696-29bfca0ddd8d",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "loot-labs"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Varick-Agents/30e16a2a-6374-475d-9154-2e186c481319",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "Varick-Agents"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/popl/2bc28d53-699a-4796-8b0c-dce2794b0d4c",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "popl"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/the-flex/79cf4d28-e152-4817-b690-7d2ad5992076",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "the-flex"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/procurify/71904f26-3ad8-42c9-85bf-f0ac0cc6a7ee",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "procurify"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/duna/909c7363-8eb0-4d61-9486-d794eeb42de9",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "duna"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/fundamental/42ebe75e-43ca-46a0-9584-5c9ee930311d?utm_source=jobs.illuminatefinancial.com",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "fundamental"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/elastix/b373615d-5e66-495c-9928-0cc0e0043602",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "elastix"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/siftstack/34433001-1245-44ca-9a1b-3afd530cffaa",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "siftstack"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/tem/dfbd9711-af85-4dfa-a50a-f08ea9eb738b",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "tem"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/genies/ae03b525-fe3e-4c81-9832-be6405e7fd0a",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "genies"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/spherecast/79b14def-8e6c-4325-a418-3031ae1c0474",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "spherecast"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/tolken/4d20e930-c496-4c80-bbb6-faee103f951d",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "tolken"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/squadai/d1b9ea43-d0dc-40e4-b72e-1eabadb328b3",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "squadai"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/haus/4ee72dc0-3bcf-4fa7-95a2-c74d6f86893b",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "haus"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/go-augment/78759a1a-b2e9-4b99-b6be-f787bac1b5dc",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "go-augment"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/arcade/5c50d1fc-d9f1-44f6-9c69-062cde7a6020",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "arcade"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/vantageanalytics/25eb1a20-0dbb-447f-acc7-987709a2b36c",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "vantageanalytics"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/oneleet/876516bd-5bb9-4b3e-b719-e4c36ba17591",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "oneleet"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/uplane/4d643fab-1e42-4f07-b28a-d3a2ec181bc5",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "uplane"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/flosports/2f350405-d385-4dc9-8113-6dea214cf04a",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "flosports"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/agi-inc/3f5a1963-8638-47c1-8711-9ceaf179e230",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "agi-inc"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/adaptive-ml/b3e24d44-d30b-4966-8267-5dff8bb6a290",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "adaptive-ml"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/conveo/87708aaa-34b0-4a5c-ad85-76ceed219b0d",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "conveo"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/stytch/bca95b19-6698-4398-b5e3-a578a2500237",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "stytch"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/runsybil-jobs/9f668bdf-e5ed-4f7d-8300-117f1ccc2bab?utm_source=WoLbQzY5R1",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "runsybil-jobs"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/percona/5f0e37c7-54d3-4300-9d31-083368beddcb",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "percona"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/ruby-labs/4f62187d-77ae-474b-97d0-cafaef757e9b",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "ruby-labs"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Aven/b1bdc3be-89c6-4645-8e79-8ea528f058da",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "Aven"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Unwrap/71ea96c5-067d-4515-8b16-6528d1ba0a92",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "Unwrap"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/Aspora/73311d4c-2ec3-4da7-b18b-87ef4886e6ed",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "Aspora"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/tem/7a447b12-48df-4113-96fa-0fe479c8033f",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "tem"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/savvyinsurance-trellis/1f49fb74-a518-404c-8904-b5954e282e94",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "savvyinsurance-trellis"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/knox-systems/25fad659-dd49-4233-a2f6-5f9c86eb1c48",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "knox-systems"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/faculty/a43658bf-95da-4b10-8b51-9f921c5ffa67",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "faculty"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/svix/84e99bc9-5cd6-4af0-af84-17d63a7494b5",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "svix"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/nace.ai/f7c756f4-8260-4032-8a49-2583e09b2087",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "nace.ai"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/cogent-security/8ed91823-a59b-469a-a6ed-51d33c34ddb9",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "cogent-security"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/monaco/448aa20c-3119-4166-a2dd-ed11b58327e3",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "monaco"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/nabla/1db45c43-5c55-4d32-b809-7881e766e5c8",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "nabla"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/speak/e78edff4-5135-4c68-932d-e449ee460ea3",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "speak"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/evenup/2d74625d-0348-48f8-8f41-3cb2bb94f4dd",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "evenup"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/root-access/6b2354e3-ca30-4ee0-8d8a-0f06fb400492",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "root-access"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/opensea/bd865eca-95dd-4efe-9304-d64532d20c69",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "opensea"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/orchard/49a214b1-4bcd-4fbb-83b6-d281fc4d1b30",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "orchard"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/socure/0fa30965-200d-435b-ad30-7f778b9f8ec7",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "socure"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/drata/938b5802-714a-4843-bf43-4b03b3c0bf12",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "drata"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/trust-wallet/f368ed72-a108-47dd-9599-916e20f603d4",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "trust-wallet"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/evenup/1c4c9ce0-2dc2-4b15-8042-2429e26459f7?source=linkedin",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "evenup"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/moss/5173ab99-7972-4427-b7d6-745dd867e451",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "moss"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/replo/b0a67afa-724c-4eca-b3ce-7cd6715014bb",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "replo"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/myTomorrows/ab0837a4-6a84-42fa-b797-7ec0a5590ecb",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "myTomorrows"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/hockeystack/d54b70ef-69a5-4a2b-ab9d-48cc22f2d5e8",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "hockeystack"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/evenup/14003192-676e-44df-998d-e2c5e01c2f69",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "evenup"
+  },
+  {
+    "status": "uncertain",
+    "url": "https://jobs.ashbyhq.com/9fin/b64aa9ae-228e-4f2e-ae4e-20fdfc6e2c85",
+    "detail": "AgentHistoryList(all_results=[], all_model_outputs=[])",
+    "role": "backend_engineer",
+    "title": "Unknown Title",
+    "company": "9fin"
+  }
+]

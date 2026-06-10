@@ -1,0 +1,22 @@
+2026-06-10 02:35:17,709  INFO     Requeued 335 pending jobs from previous runs
+2026-06-10 02:35:17,709  INFO     Searching for forward_deployed jobs...
+2026-06-10 02:35:17,709  INFO     SerpAPI returned 0 unique job postings for forward_deployed
+2026-06-10 02:35:17,709  INFO     Searching for full_stack jobs...
+2026-06-10 02:35:17,709  INFO     SerpAPI returned 0 unique job postings for full_stack
+2026-06-10 02:35:17,709  INFO     Searching for ai_engineer jobs...
+2026-06-10 02:35:17,710  INFO     SerpAPI returned 0 unique job postings for ai_engineer
+2026-06-10 02:35:17,710  INFO     Searching for backend_engineer jobs...
+2026-06-10 02:35:17,710  INFO     SerpAPI returned 0 unique job postings for backend_engineer
+2026-06-10 02:35:17,710  INFO     Queued 335 new jobs | Already seen 0 | Fetch errors 0
+2026-06-10 02:35:17,710  INFO     Applying with 5 browser workers...
+2026-06-10 02:35:17,710  INFO     [forward_deployed#1] Applying: reflectionai — Unknown Title
+2026-06-10 02:35:17,857  INFO     [forward_deployed#2] Applying: forge — Unknown Title
+2026-06-10 02:35:17,906  INFO     [full_stack#1] Applying: Snappy — Unknown Title
+2026-06-10 02:35:17,932  INFO     [ai_engineer#1] Applying: sardine — Unknown Title
+2026-06-10 02:35:17,959  INFO     [backend_engineer#1] Applying: real — Unknown Title
+2026-06-10 02:38:15,031  INFO     [forward_deployed#2] ?? (uncertain) https://jobs.ashbyhq.com/forge/ca54fd9a-55eb-45ae-ba48-f666747a24e8?embed=js
+2026-06-10 02:38:31,986  INFO     [full_stack#1] ?? (uncertain) https://jobs.ashbyhq.com/Snappy/c6967b28-a4a7-4ef5-9fa8-7064a3e8bfca?utm_source=remotive.com&ref=remotive.com
+2026-06-10 02:38:35,034  INFO     [forward_deployed#2] Applying: cinder — Unknown Title
+2026-06-10 02:38:51,991  INFO     [full_stack#1] Applying: nash — Unknown Title
+2026-06-10 02:41:03,558  INFO     [forward_deployed#1] ?? (uncertain) https://jobs.ashbyhq.com/reflectionai/8b97b583-3cc6-4834-ae2c-d5aecf22ed7d
+2026-06-10 02:41:23,562  INFO     [forward_deployed#1] Applying: elevenlabs — Unknown Title

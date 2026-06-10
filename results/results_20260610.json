@@ -1,0 +1,18 @@
+[
+  {
+    "status": "applied",
+    "url": "https://jobs.ashbyhq.com/nash/9024ea9d-648a-4c92-8678-01b2b5357d1e",
+    "detail": "SUCCESS: Thank you for your interest in Nash! Your application was successfully submitted (Ashby Success banner shown).",
+    "role": "full_stack",
+    "title": "Unknown Title",
+    "company": "nash"
+  },
+  {
+    "status": "flagged_spam",
+    "url": "https://jobs.ashbyhq.com/sardine/2c8f0342-b8af-4cc2-85cd-67bc48275568",
+    "detail": "ERROR: We couldn't submit your application \u2014 Ashby flagged the submission as \u201cpossible spam\u201d (message: \u201cYour application submission was flagged as possible spam. If you believe this was a mistake, please submit your application again.\u201d).",
+    "role": "ai_engineer",
+    "title": "Unknown Title",
+    "company": "sardine"
+  }
+]

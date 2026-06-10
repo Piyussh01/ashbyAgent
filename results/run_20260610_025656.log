@@ -1,0 +1,20 @@
+2026-06-10 02:56:56,743  INFO     Requeued 332 pending jobs from previous runs
+2026-06-10 02:56:56,743  INFO     Searching for forward_deployed jobs...
+2026-06-10 02:56:56,743  INFO     SerpAPI returned 0 unique job postings for forward_deployed
+2026-06-10 02:56:56,743  INFO     Searching for full_stack jobs...
+2026-06-10 02:56:56,743  INFO     SerpAPI returned 0 unique job postings for full_stack
+2026-06-10 02:56:56,743  INFO     Searching for ai_engineer jobs...
+2026-06-10 02:56:56,743  INFO     SerpAPI returned 0 unique job postings for ai_engineer
+2026-06-10 02:56:56,743  INFO     Searching for backend_engineer jobs...
+2026-06-10 02:56:56,743  INFO     SerpAPI returned 0 unique job postings for backend_engineer
+2026-06-10 02:56:56,743  INFO     Queued 332 new jobs | Already seen 0 | Fetch errors 0
+2026-06-10 02:56:56,743  INFO     Applying with 5 browser workers...
+2026-06-10 02:56:56,744  INFO     [forward_deployed#1] Applying: cinder — Unknown Title
+2026-06-10 02:56:56,894  INFO     [forward_deployed#2] Applying: elevenlabs — Unknown Title
+2026-06-10 02:56:56,941  INFO     [full_stack#1] Applying: nash — Unknown Title
+2026-06-10 02:56:56,968  INFO     [ai_engineer#1] Applying: sardine — Unknown Title
+2026-06-10 02:56:56,994  INFO     [backend_engineer#1] Applying: real — Unknown Title
+2026-06-10 02:59:50,209  INFO     [full_stack#1] OK (applied) https://jobs.ashbyhq.com/nash/9024ea9d-648a-4c92-8678-01b2b5357d1e
+2026-06-10 03:00:10,211  INFO     [full_stack#1] Applying: tem — Unknown Title
+2026-06-10 03:01:20,655  INFO     [ai_engineer#1] SPAM (flagged_spam) https://jobs.ashbyhq.com/sardine/2c8f0342-b8af-4cc2-85cd-67bc48275568
+2026-06-10 03:01:40,658  INFO     [ai_engineer#1] Applying: strava — Unknown Title

@@ -15,6 +15,7 @@ import asyncio
 import json
 import logging
 import re
+import sqlite3
 import sys
 import time
 from datetime import datetime
@@ -33,19 +34,177 @@ RESULTS_DIR = Path(__file__).parent / "results"
 RESULTS_DIR.mkdir(exist_ok=True)
 
 LOG_FILE = RESULTS_DIR / f"run_{datetime.now():%Y%m%d_%H%M%S}.log"
+# force=True: browser_use installs root handlers at import time, which makes
+# a plain basicConfig() a silent no-op (this is why log files were empty).
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s  %(levelname)-7s  %(message)s",
     handlers=[logging.StreamHandler(), logging.FileHandler(LOG_FILE)],
+    force=True,
 )
 log = logging.getLogger("ashby")
+
+
+# ── Local dedupe database ─────────────────────────────────
+class JobStore:
+    def __init__(self, db_path: Path):
+        db_path.parent.mkdir(exist_ok=True)
+        self.conn = sqlite3.connect(db_path)
+        self.conn.execute(
+            """
+            CREATE TABLE IF NOT EXISTS jobs (
+                url TEXT PRIMARY KEY,
+                role TEXT NOT NULL,
+                title TEXT,
+                company TEXT,
+                status TEXT NOT NULL,
+                detail TEXT,
+                first_seen TEXT NOT NULL,
+                updated_at TEXT NOT NULL
+            )
+            """
+        )
+        self.conn.commit()
+
+    def has_seen(self, url: str) -> bool:
+        row = self.conn.execute("SELECT status FROM jobs WHERE url = ?", (url,)).fetchone()
+        if row is None:
+            return False
+        return row[0] not in {"queued", "in_progress"}
+
+    def claim(self, job: dict) -> bool:
+        now = datetime.now().isoformat(timespec="seconds")
+        row = self.conn.execute("SELECT status FROM jobs WHERE url = ?", (job["url"],)).fetchone()
+        if row is not None:
+            if row[0] not in {"queued", "in_progress"}:
+                return False
+            self.conn.execute(
+                """
+                UPDATE jobs
+                SET role = ?, title = ?, company = ?, status = ?, updated_at = ?
+                WHERE url = ?
+                """,
+                (
+                    job["role"],
+                    job.get("title", ""),
+                    job.get("company", ""),
+                    "queued",
+                    now,
+                    job["url"],
+                ),
+            )
+            self.conn.commit()
+            return True
+
+        try:
+            self.conn.execute(
+                """
+                INSERT INTO jobs (url, role, title, company, status, detail, first_seen, updated_at)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    job["url"],
+                    job["role"],
+                    job.get("title", ""),
+                    job.get("company", ""),
+                    "queued",
+                    "",
+                    now,
+                    now,
+                ),
+            )
+            self.conn.commit()
+            return True
+        except sqlite3.IntegrityError:
+            return False
+
+    def update_result(self, result: dict) -> None:
+        now = datetime.now().isoformat(timespec="seconds")
+        self.conn.execute(
+            """
+            UPDATE jobs
+            SET status = ?, detail = ?, updated_at = ?
+            WHERE url = ?
+            """,
+            (result["status"], result.get("detail", ""), now, result["url"]),
+        )
+        self.conn.commit()
+
+    def pending_jobs(self) -> list[dict]:
+        """Jobs claimed in a previous run but never finished (e.g. the run
+        crashed or every agent died) — requeue them without a new search."""
+        rows = self.conn.execute(
+            """
+            SELECT url, role, title, company FROM jobs
+            WHERE status IN ('queued', 'in_progress')
+            """
+        ).fetchall()
+        return [
+            {"url": r[0], "role": r[1], "title": r[2], "company": r[3]}
+            for r in rows
+        ]
+
+    def mark_in_progress(self, job: dict) -> None:
+        now = datetime.now().isoformat(timespec="seconds")
+        self.conn.execute(
+            """
+            UPDATE jobs
+            SET status = ?, updated_at = ?
+            WHERE url = ?
+            """,
+            ("in_progress", now, job["url"]),
+        )
+        self.conn.commit()
+
+    def close(self) -> None:
+        self.conn.close()
+
+
+async def close_browser(browser: Browser) -> None:
+    for method_name in ("close", "stop", "kill"):
+        method = getattr(browser, method_name, None)
+        if method is None:
+            continue
+        result = method()
+        if asyncio.iscoroutine(result):
+            await result
+        return
+
+
+def classify_agent_result(result) -> dict:
+    # Classify on the agent's final answer (the done-action text), not the
+    # AgentHistoryList repr — in the repr the summary is buried inside
+    # {'text': "SUCCESS: ..."} and line-anchored regexes never match.
+    final = None
+    final_fn = getattr(result, "final_result", None)
+    if callable(final_fn):
+        try:
+            final = final_fn()
+        except Exception:
+            final = None
+    summary = str(final) if final else str(result)
+    upper = summary.upper()
+
+    if "CAPTCHA_BLOCKED" in upper:
+        status = "skipped_captcha"
+    elif "FLAGGED AS POSSIBLE SPAM" in upper:
+        status = "flagged_spam"
+    elif re.search(r"\bERROR\s*:", upper):
+        status = "error"
+    elif re.search(r"\bSUCCESS\s*:", upper):
+        status = "applied"
+    else:
+        status = "uncertain"
+
+    detail = summary if final else str(result)
+    return {"status": status, "detail": detail}
 
 
 # ═══════════════════════════════════════════════════════════
 # Phase 1 – Job Discovery via SerpAPI
 # ═══════════════════════════════════════════════════════════
 
-def search_jobs(query: str, max_results: int) -> list[dict]:
+def search_jobs(query: str, max_results: int, role: str) -> list[dict]:
     """Return a list of {url, title, snippet} from Google via SerpAPI."""
     if not config.SERPAPI_KEY:
         log.error("SERPAPI_KEY is empty. Set it in .env")
@@ -101,7 +260,7 @@ def search_jobs(query: str, max_results: int) -> list[dict]:
             seen.add(j["url"])
             unique.append(j)
 
-    log.info(f"SerpAPI returned {len(unique)} unique job postings")
+    log.info(f"SerpAPI returned {len(unique)} unique job postings for {role}")
     return unique[:max_results]
 
 
@@ -118,7 +277,7 @@ HEADERS = {
 }
 
 
-def analyze_page(url: str) -> dict | None:
+def analyze_page(url: str, role: str) -> dict | None:
     """Fetch an Ashby posting page and extract metadata.
 
     Returns None if the page can't be reached.
@@ -153,6 +312,7 @@ def analyze_page(url: str) -> dict | None:
 
     return {
         "url": url,
+        "role": role,
         "title": title,
         "company": company,
         "description": description,
@@ -188,6 +348,8 @@ STEP 3 — Scroll down to the application form and fill it in:
 STEP 4 — Upload resume:
   Click the resume/CV upload button and select:
   {config.RESUME_PATH}
+  Do NOT click "Autofill with resume", "Autofill application", "Parse resume",
+  or any similar resume-autofill button. Only use the upload/file picker control.
 
 STEP 5 — Open-ended / free-text questions:
   For ANY text-area or free-text question (e.g. "Why are you interested?",
@@ -223,6 +385,7 @@ STEP 9 — Report the result:
 RULES:
   • Do NOT click Sign In / Log In buttons.
   • Do NOT create any accounts.
+  • Do NOT use resume autofill. Upload the file only.
   • If a field is not on the form, skip it.
   • If a required field has no obvious value, leave a reasonable default.
 """
@@ -241,18 +404,84 @@ async def apply_to_job(job: dict, llm, browser: Browser) -> dict:
     )
 
     try:
-        result = await agent.run(max_steps=config.MAX_AGENT_STEPS)
-        text = str(result).upper()
+        result = await asyncio.wait_for(
+            agent.run(max_steps=config.MAX_AGENT_STEPS),
+            timeout=config.JOB_TIMEOUT_SECONDS,
+        )
+        classified = classify_agent_result(result)
+        return {"status": classified["status"], "url": job["url"], "detail": classified["detail"]}
 
-        if "CAPTCHA_BLOCKED" in text:
-            return {"status": "skipped_captcha", "url": job["url"], "detail": str(result)}
-        if "SUCCESS" in text:
-            return {"status": "applied", "url": job["url"], "detail": str(result)}
-        # Ambiguous — still log it
-        return {"status": "uncertain", "url": job["url"], "detail": str(result)}
-
+    except asyncio.TimeoutError:
+        return {
+            "status": "timeout",
+            "url": job["url"],
+            "detail": f"Timed out after {config.JOB_TIMEOUT_SECONDS} seconds",
+        }
     except Exception as exc:
         return {"status": "error", "url": job["url"], "detail": str(exc)}
+
+
+def make_browser(worker_name: str) -> Browser:
+    """One fresh Browser per job: browser_use tears the session down at the
+    end of every Agent.run(), so a reused Browser fails all later jobs with
+    'CDP client not initialized'."""
+    profile_dir = config.PROFILES_DIR / worker_name.replace("#", "_")
+    profile_dir.mkdir(parents=True, exist_ok=True)
+    kwargs = {
+        "headless": config.HEADLESS,
+        "user_data_dir": str(profile_dir),
+        "wait_between_actions": config.WAIT_BETWEEN_ACTIONS,
+    }
+    if config.CHROME_EXECUTABLE_PATH:
+        kwargs["executable_path"] = config.CHROME_EXECUTABLE_PATH
+    return Browser(**kwargs)
+
+
+async def role_worker(
+    role: str,
+    worker_id: int,
+    queue: asyncio.Queue,
+    store: JobStore,
+    results: list[dict],
+    results_file: Path,
+    result_lock: asyncio.Lock,
+) -> None:
+    llm = BrowserUseOpenAI(model=config.OPENAI_MODEL, api_key=config.OPENAI_API_KEY)
+    worker_name = f"{role}#{worker_id}"
+
+    while True:
+        job = await queue.get()
+        if job is None:
+            queue.task_done()
+            break
+
+        store.mark_in_progress(job)
+        log.info(f"[{worker_name}] Applying: {job['company']} — {job['title']}")
+        browser = make_browser(worker_name)
+        try:
+            result = await apply_to_job(job, llm, browser)
+        finally:
+            await close_browser(browser)
+        result["role"] = role
+        result["title"] = job.get("title", "")
+        result["company"] = job.get("company", "")
+        store.update_result(result)
+
+        tag = {
+            "applied": "OK",
+            "skipped_captcha": "SKIP",
+            "flagged_spam": "SPAM",
+            "timeout": "TIMEOUT",
+            "error": "FAIL",
+        }.get(result["status"], "??")
+        log.info(f"[{worker_name}] {tag} ({result['status']}) {job['url']}")
+
+        async with result_lock:
+            results.append(result)
+            results_file.write_text(json.dumps(results, indent=2))
+
+        queue.task_done()
+        await asyncio.sleep(config.DELAY_BETWEEN_APPS)
 
 
 # ═══════════════════════════════════════════════════════════
@@ -273,55 +502,92 @@ async def run():
         log.error(f"Resume not found: {config.RESUME_PATH}")
         sys.exit(1)
 
-    # ── Phase 1: Discover ─────────────────────────────────
-    log.info("Phase 1 ▸ Searching for jobs…")
-    raw_jobs = search_jobs(config.SEARCH_QUERY, config.MAX_RESULTS)
-
-    # ── Phase 2: Analyze ──────────────────────────────────
-    log.info("Phase 2 ▸ Analyzing job pages…")
-    jobs: list[dict] = []
-    fetch_errors = 0
-
-    for raw in raw_jobs:
-        info = analyze_page(raw["url"])
-        if info is None:
-            fetch_errors += 1
-            continue
-        jobs.append(info)
-        log.info(f"  ✓ Queued: {info['company']} — {info['title']}")
-
-    log.info(f"Queued {len(jobs)} jobs  |  Failed to fetch {fetch_errors}")
-
-    if not jobs:
-        log.warning("No eligible jobs found. Try broadening the search query.")
-        return
-
-    # ── Phase 3: Apply ────────────────────────────────────
-    log.info("Phase 3 ▸ Applying via browser-use agent…")
-    llm = BrowserUseOpenAI(model=config.OPENAI_MODEL, api_key=config.OPENAI_API_KEY)
-    browser = Browser(headless=config.HEADLESS)
-
+    store = JobStore(config.JOBS_DB_PATH)
     results: list[dict] = []
     results_file = RESULTS_DIR / f"results_{datetime.now():%Y%m%d}.json"
+    result_lock = asyncio.Lock()
+    queues: dict[str, asyncio.Queue] = {}
+    worker_tasks: list[asyncio.Task] = []
 
     try:
-        for idx, job in enumerate(jobs, 1):
-            log.info(f"[{idx}/{len(jobs)}] {job['company']} — {job['title']}")
-            result = await apply_to_job(job, llm, browser)
-            results.append(result)
+        # ── Phase 1/2: Discover, analyze, and claim unseen jobs ─────────
+        total_queued = 0
+        total_seen = 0
+        fetch_errors = 0
+        queued_urls: set[str] = set()
 
-            tag = {"applied": "OK", "skipped_captcha": "SKIP", "error": "FAIL"}.get(
-                result["status"], "??"
-            )
-            log.info(f"  ➜ {tag}  ({result['status']})")
+        for plan in config.ROLE_PLANS:
+            queues[plan["name"]] = asyncio.Queue()
 
-            # Persist incrementally
-            results_file.write_text(json.dumps(results, indent=2))
+        # Requeue jobs left over from a previous interrupted run
+        for job in store.pending_jobs():
+            if job["role"] in queues:
+                await queues[job["role"]].put(job)
+                queued_urls.add(job["url"])
+                total_queued += 1
+        if total_queued:
+            log.info(f"Requeued {total_queued} pending jobs from previous runs")
 
-            if idx < len(jobs):
-                await asyncio.sleep(config.DELAY_BETWEEN_APPS)
+        for plan in config.ROLE_PLANS:
+            role = plan["name"]
+            log.info(f"Searching for {role} jobs...")
+            raw_jobs = search_jobs(plan["query"], config.MAX_RESULTS_PER_ROLE, role)
+
+            for raw in raw_jobs:
+                if raw["url"] in queued_urls or store.has_seen(raw["url"]):
+                    total_seen += 1
+                    continue
+
+                info = analyze_page(raw["url"], role)
+                if info is None:
+                    fetch_errors += 1
+                    continue
+
+                if store.claim(info):
+                    await queues[role].put(info)
+                    queued_urls.add(info["url"])
+                    total_queued += 1
+                    log.info(f"  Queued [{role}]: {info['company']} — {info['title']}")
+                else:
+                    total_seen += 1
+
+        log.info(
+            f"Queued {total_queued} new jobs | Already seen {total_seen} | Fetch errors {fetch_errors}"
+        )
+
+        if total_queued == 0:
+            log.warning("No new jobs found. Local database prevented duplicate applications.")
+            return
+
+        # ── Phase 3: Apply with role-specific concurrent workers ────────
+        total_workers = sum(plan["workers"] for plan in config.ROLE_PLANS)
+        log.info(f"Applying with {total_workers} browser workers...")
+
+        for plan in config.ROLE_PLANS:
+            role = plan["name"]
+            for worker_id in range(1, plan["workers"] + 1):
+                worker_tasks.append(
+                    asyncio.create_task(
+                        role_worker(
+                            role,
+                            worker_id,
+                            queues[role],
+                            store,
+                            results,
+                            results_file,
+                            result_lock,
+                        )
+                    )
+                )
+
+        for plan in config.ROLE_PLANS:
+            role = plan["name"]
+            for _ in range(plan["workers"]):
+                await queues[role].put(None)
+
+        await asyncio.gather(*worker_tasks)
     finally:
-        await browser.close()
+        store.close()
 
     # ── Summary ───────────────────────────────────────────
     counts = {}
